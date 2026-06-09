@@ -1,0 +1,244 @@
+﻿@inherits LayoutComponentBase
+@using Telerik.Blazor
+@using Telerik.Blazor.Components
+@inject IJSRuntime JS
+@inject ApiLib _apiLib
+@inject NavigationManager _navigationmanager
+
+<TelerikMediaQuery Media="@SmallScreenMediaQuery"
+                   OnChange="@((doesMatch) => IsSmallScreen = doesMatch)">
+</TelerikMediaQuery>
+
+<TelerikRootComponent>
+    <div class="page-layout-wrapper @(UsingSmallScreen ? "is-mobile" : "")">
+
+        @if (_apiLib.IsLogin && _isPengurus)
+        {
+            @* Tampilkan sidebar hanya jika tidak di mobile, ATAU di mobile dalam kondisi menu dibuka *@
+            @if (!UsingSmallScreen || (UsingSmallScreen && _isMenuOpen))
+            {
+                <div class="sidebar-container shadow-sm">
+                    <NavMenu OnMenuClick="ToggleMenu" IsMobile="UsingSmallScreen" />
+                </div>
+            }
+        }
+
+        <main class="main-content-panel">
+            <div class="top-navbar-row px-3 d-flex align-items-center justify-content-between">
+
+                <div class="d-flex align-items-center">
+                    @if (UsingSmallScreen && _apiLib.IsLogin && _isPengurus)
+                    {
+                        <button class="btn btn-hamburger shadow-sm d-flex align-items-center justify-content-center" @onclick="ToggleMenu" aria-label="Toggle Menu">
+                            @if (_isMenuOpen)
+                            {
+                                <i class="bi bi-x-lg fs-5 fw-bold"></i>
+                            }
+                            else
+                            {
+                                <i class="bi bi-list fs-4"></i>
+                            }
+                        </button>
+                    }
+                </div>
+
+                <div class="user-action-zone d-flex align-items-center gap-3">
+                    <div class="admin-badge d-none d-sm-flex align-items-center gap-2">
+                        <span class="status-indicator"></span>
+                        <small class="fw-bold text-secondary">Sistem RT Aktif</small>
+                    </div>
+                    @if (_apiLib.IsLogin)
+                    {
+                        <a href="Logout" class="btn-top-logout shadow-sm">
+                            <i class="bi bi-box-arrow-right text-danger me-2"></i> Logout
+                        </a>
+                    }
+                    else
+                    {
+                        <a href="Login" class="btn-top-logout shadow-sm">
+                            <i class="bi bi-box-arrow-right text-primary me-2"></i> Login
+                        </a>
+                    }
+                </div>
+            </div>
+
+            <article class="content-body-viewport p-3">
+                <CascadingValue Value="@this">
+                    @Body
+                </CascadingValue>
+            </article>
+        </main>
+    </div>
+
+    <div id="blazor-error-ui" data-nosnippet class="custom-error-toast shadow-lg">
+        <div class="d-flex align-items-center gap-2">
+            <i class="bi bi-exclamation-circle-fill text-danger"></i>
+            <span class="small font-semibold">Sistem mengalami gangguan.</span>
+        </div>
+        <a href="." class="reload btn btn-sm btn-light border mx-2 fw-bold">Reload</a>
+        <span class="dismiss">🗙</span>
+    </div>
+</TelerikRootComponent>
+
+<style>
+    .page-layout-wrapper {
+        display: flex;
+        min-height: 100vh;
+        background-color: #f8fafc;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .sidebar-container {
+        width: 260px;
+        background-color: #ffffff;
+        border-right: 1px solid #e2e8f0;
+        z-index: 999;
+        transition: all 0.2s ease;
+    }
+
+    .main-content-panel {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+    }
+
+    .top-navbar-row {
+        height: 70px;
+        background-color: #ffffff;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    .content-body-viewport {
+        flex: 1;
+        overflow-y: auto;
+    }
+
+    .btn-hamburger {
+        background-color: #0d6efd !important;
+        color: #ffffff !important;
+        border: none;
+        width: 42px;
+        height: 42px;
+        border-radius: 10px;
+        transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+        .btn-hamburger:hover {
+            background-color: #0b58ca !important;
+        }
+
+        .btn-hamburger:active {
+            transform: scale(0.95);
+        }
+
+    .page-layout-wrapper.is-mobile {
+        flex-direction: column;
+    }
+
+        .page-layout-wrapper.is-mobile .sidebar-container {
+            position: absolute;
+            top: 70px;
+            left: 0;
+            width: 100%;
+            height: calc(100vh - 70px);
+            background-color: #ffffff;
+            border-right: none;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+    .admin-badge {
+        background-color: #f1f5f9;
+        padding: 0.4rem 0.75rem;
+        border-radius: 20px;
+        font-size: 0.8rem;
+    }
+
+    .status-indicator {
+        width: 8px;
+        height: 8px;
+        background-color: #10b981;
+        border-radius: 50%;
+        display: inline-block;
+    }
+
+    .btn-top-logout {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.45rem 1rem;
+        background-color: #ffffff;
+        color: #475569;
+        font-size: 0.85rem;
+        font-weight: 600;
+        border-radius: 10px;
+        text-decoration: none;
+        border: 1px solid #e2e8f0;
+    }
+
+        .btn-top-logout:hover {
+            background-color: #fff1f2;
+            color: #e11d48;
+        }
+
+    .custom-error-toast {
+        background-color: #ffffff !important;
+        border-left: 4px solid #ef4444 !important;
+        border-radius: 12px !important;
+        padding: 14px 20px !important;
+        position: fixed;
+        bottom: 1rem;
+        right: 1rem;
+        z-index: 9999;
+    }
+</style>
+
+@code {
+    private bool _isMenuOpen = false;
+    private bool IsSmallScreen { get; set; } = default!;
+    private string SmallScreenMediaQuery { get; set; } = "(max-width: 767px)";
+
+    private bool _isPengurus = false;
+
+    public bool UsingSmallScreen => IsSmallScreen;
+
+    public async Task GoBack() => await JS.InvokeVoidAsync("history.back");
+
+    private void ToggleMenu()
+    {
+        _isMenuOpen = !_isMenuOpen;
+    }
+
+    protected override void OnInitialized()
+    {
+        EvaluasiHakAksesDanRute();
+    }
+
+    protected override void OnParametersSet()
+    {
+        EvaluasiHakAksesDanRute();
+    }
+
+    private void EvaluasiHakAksesDanRute()
+    {
+        if (_apiLib.IsLogin && _apiLib.UserLogin?.szUserType?.ToLower() == "pengurus")
+        {
+            _isPengurus = true;
+        }
+        else
+        {
+            _isPengurus = false;
+        }
+
+        if (_apiLib.IsLogin && _apiLib.UserLogin?.szUserType?.ToLower() == "warga")
+        {
+            var currentRelativePath = _navigationmanager.ToBaseRelativePath(_navigationmanager.Uri);
+
+            if (!string.IsNullOrEmpty(currentRelativePath) && currentRelativePath != "/")
+            {
+                _navigationmanager.NavigateTo("/");
+            }
+        }
+
+        StateHasChanged();
+    }
+}

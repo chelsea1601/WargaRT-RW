@@ -1,0 +1,125 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows,browser
+build_property.RootNamespace = Warga.UI.Shared
+build_property.RootNamespace = Warga.UI.Shared
+build_property.ProjectDir = C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Layout/NavMenuUnAuth.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE5hdk1lbnVVbkF1dGgucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Agama/Agama.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWdhbWFcQWdhbWEucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Agama/AgamaEdit.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWdhbWFcQWdhbWFFZGl0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Agenda/Agenda.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWdlbmRhXEFnZW5kYS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Agenda/AgendaEdit.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWdlbmRhXEFnZW5kYUVkaXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Auth/Login.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXV0aFxMb2dpbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Auth/Logout.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXV0aFxMb2dvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/CashInOut/CashInOut.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FzaEluT3V0XENhc2hJbk91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/CashInOut/CashInOutEdit.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FzaEluT3V0XENhc2hJbk91dEVkaXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Citizen/Citizen.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2l0aXplblxDaXRpemVuLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Citizen/CitizenEdit.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2l0aXplblxDaXRpemVuRWRpdC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Counter.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291bnRlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Dashboard/Dashboard.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGFzaGJvYXJkXERhc2hib2FyZC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Dashboard/DashboardInfo.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGFzaGJvYXJkXERhc2hib2FyZEluZm8ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Dashboard/DashboardSaldoKas.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGFzaGJvYXJkXERhc2hib2FyZFNhbGRvS2FzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Dashboard/DashboardSaldoKasByMonth.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGFzaGJvYXJkXERhc2hib2FyZFNhbGRvS2FzQnlNb250aC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Info/Info.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5mb1xJbmZvLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Info/InfoEdit.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5mb1xJbmZvRWRpdC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/User/User.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXNlclxVc2VyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/User/UserEdit.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXNlclxVc2VyRWRpdC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Pages/Weather.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcV2VhdGhlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Um91dGVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-67dmqnoa7s
+
+[C:/Users/Chelsea Indra/source/repos/Warga.UI/Warga.UI.Shared/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE5hdk1lbnUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-ecrn7uuq1l

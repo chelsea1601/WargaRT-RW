@@ -1,0 +1,118 @@
+﻿<div class="brand-sidebar-header navbar navbar-light">
+    <div class="container-fluid d-flex align-items-center gap-2 px-3">
+        <div class="brand-icon-box">
+            <img src="_content/Warga.UI.Shared/images/Logo-removebg-preview.png" alt="Logo" class="brand-logo-img" />
+        </div>
+        <a class="navbar-brand fw-extrabold text-dark tracking-tight" href="">Warga<span class="text-primary">.UI</span></a>
+    </div>
+</div>
+
+<div class="nav-scrollable" onclick="document.querySelector('.navbar-toggler').click()">
+    <div class="d-flex flex-column align-items-center justify-content-center flex-grow-1 px-4 text-center locked-zone">
+
+        <div class="lock-icon-circle mb-3 shadow-sm animate-pulse">
+            <i class="bi bi-lock-fill text-muted fs-4"></i>
+        </div>
+
+        <p class="text-muted small mb-4 text-balanced">Silakan login terlebih dahulu untuk mengakses menu aplikasi</p>
+
+        <a href="Login" class="btn btn-primary btn-sm px-4 py-2 fw-bold btn-login-minimalis shadow-sm">
+            <i class="bi bi-box-arrow-in-right me-2"></i> Masuk Ke Sistem
+        </a>
+
+    </div>
+</div>
+
+<style>
+    /* ==========================================
+           SUPER MINIMALIST SIDEBAR STYLING
+           ========================================== */
+    .brand-sidebar-header {
+        height: 70px;
+        background-color: #ffffff;
+        border-bottom: 1px solid #f1f5f9;
+    }
+
+    .brand-icon-box {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        background: linear-gradient(135deg, #e7f0ff 0%, #d2e3fc 100%);
+        border-radius: 8px;
+        overflow: hidden;
+        padding: 4px;
+    }
+
+    .brand-logo-img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .navbar-brand {
+        font-size: 1.2rem;
+        letter-spacing: -0.5px;
+    }
+
+    .fw-extrabold {
+        font-weight: 800;
+    }
+
+    /* Area Kunci Menu */
+    .locked-zone {
+        height: calc(100vh - 120px);
+    }
+
+    .lock-icon-circle {
+        width: 54px;
+        height: 54px;
+        background-color: #f1f5f9;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #e2e8f0;
+    }
+
+    .text-balanced {
+        max-width: 190px;
+        font-size: 0.8rem;
+        line-height: 1.4;
+    }
+
+    .btn-login-minimalis {
+        border-radius: 10px;
+        font-size: 0.85rem;
+        letter-spacing: 0.2px;
+        transition: transform 0.2s, background-color 0.2s;
+    }
+
+        .btn-login-minimalis:hover {
+            transform: translateY(-1px);
+        }
+
+    /* Efek animasi denyut halus pada ikon gembok */
+    .animate-pulse {
+        animation: pulse 2s infinite;
+    }
+
+    @@keyframes pulse {
+        0% {
+            transform: scale(1);
+        }
+
+        50% {
+            transform: scale(1.04);
+        }
+
+        100% {
+            transform: scale(1);
+        }
+    }
+</style>
+
+@code {
+
+}

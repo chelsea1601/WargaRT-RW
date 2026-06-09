@@ -1,0 +1,163 @@
+﻿@inject ApiLib _apilib
+@inject IJSRuntime JS
+
+<div class="row g-3">
+    <div class="col-12 col-md-4">
+        <TelerikCard Class="custom-dashboard-card border-start-primary shadow-sm">
+            <CardHeader Class="pb-1">
+                <CardTitle Class="text-muted text-uppercase small fw-bold tracking-wider">
+                    <i class="bi bi-wallet2 text-primary me-2"></i>Saldo Kas Saat Ini
+                </CardTitle>
+            </CardHeader>
+            <CardBody>
+                <h3 class="fw-extrabold text-dark mb-0">
+                    Rp @_data.decSaldoKas.GetValueOrDefault().ToString("n0")
+                </h3>
+            </CardBody>
+        </TelerikCard>
+    </div>
+
+    <div class="col-12 col-md-4">
+        <TelerikCard Class="custom-dashboard-card border-start-success shadow-sm">
+            <CardHeader Class="pb-1">
+                <CardTitle Class="text-muted text-uppercase small fw-bold tracking-wider">
+                    <i class="bi bi-arrow-down-left-circle text-success me-2"></i>Total Uang Masuk
+                </CardTitle>
+            </CardHeader>
+            <CardBody>
+                <h3 class="fw-extrabold text-success mb-0">
+                    Rp @_saldoMasuk.decSaldoKas.GetValueOrDefault().ToString("n0")
+                </h3>
+            </CardBody>
+        </TelerikCard>
+    </div>
+
+    <div class="col-12 col-md-4">
+        <TelerikCard Class="custom-dashboard-card border-start-danger shadow-sm">
+            <CardHeader Class="pb-1">
+                <CardTitle Class="text-muted text-uppercase small fw-bold tracking-wider">
+                    <i class="bi bi-arrow-up-right-circle text-danger me-2"></i>Total Uang Keluar
+                </CardTitle>
+            </CardHeader>
+            <CardBody>
+                <h3 class="fw-extrabold text-danger mb-0">
+                    Rp @_saldoKeluar.decSaldoKas.GetValueOrDefault().ToString("n0")
+                </h3>
+            </CardBody>
+        </TelerikCard>
+    </div>
+
+    <div class="col-12 d-flex justify-content-end mt-3">
+        <TelerikButton OnClick="DownloadMutasiKasHandler" Class="btn-download-mutasi shadow-sm">
+            <i class="bi bi-cloud-arrow-down-fill me-2 fs-6"></i> Unduh Detail Mutasi Uang Kas (PDF)
+        </TelerikButton>
+    </div>
+</div>
+
+<style>
+    /* ==========================================
+           DASHBOARD CARD STYLING
+           ========================================== */
+    .custom-dashboard-card.k-card {
+        border-radius: 14px !important;
+        border: 1px solid rgba(0, 0, 0, 0.04) !important;
+        background: #ffffff;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+        .custom-dashboard-card.k-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.04) !important;
+        }
+
+    .custom-dashboard-card .k-card-header {
+        background: transparent !important;
+        border: none !important;
+    }
+
+    .fw-extrabold {
+        font-weight: 800;
+        letter-spacing: -0.5px;
+    }
+
+    .tracking-wider {
+        letter-spacing: 0.5px;
+    }
+
+    .border-start-primary {
+        border-left: 5px solid #0d6efd !important;
+    }
+
+    .border-start-success {
+        border-left: 5px solid #198754 !important;
+    }
+
+    .border-start-danger {
+        border-left: 5px solid #dc3545 !important;
+    }
+
+    /* ==========================================
+           MODERN DOWNLOAD BUTTON STYLING
+           ========================================== */
+    .btn-download-mutasi.k-button {
+        background-color: #e7f0ff !important;
+        color: #0d6efd !important;
+        border: 1px solid #d2e3fc !important;
+        border-radius: 10px !important;
+        padding: 0.6rem 1.2rem !important;
+        font-size: 0.85rem !important;
+        font-weight: 700 !important;
+        transition: all 0.2s ease-in-out !important;
+    }
+
+        .btn-download-mutasi.k-button:hover {
+            background-color: #0d6efd !important;
+            color: #ffffff !important;
+            border-color: #0d6efd !important;
+            transform: translateY(-1px);
+        }
+</style>
+
+@code {
+    private DashboardSaldoData _data { set; get; } = new();
+    private DashboardSaldoData _saldoMasuk { get; set; } = new();
+    private DashboardSaldoData _saldoKeluar { get; set; } = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        await pInitui();
+    }
+
+    private async Task pInitui()
+    {
+        _data = await _apilib.MyGetApi<DashboardSaldoData>(DashboardConstant.Api.GetDashboardSaldoData) ?? new();
+        _saldoMasuk = await _apilib.MyGetApi<DashboardSaldoData>(DashboardConstant.Api.GetDashboardSaldoDataIn) ?? new();
+        _saldoKeluar = await _apilib.MyGetApi<DashboardSaldoData>(DashboardConstant.Api.GetDashboardSaldoDataOut) ?? new();
+    }
+
+    private async Task DownloadMutasiKasHandler()
+    {
+        string? fileUrl = await _apilib.MyGetApi<string?>(CashinoutConstant.Api.DownloadCashInOut);
+        if (string.IsNullOrEmpty(fileUrl) == false)
+        {
+            string fileDownloadUrl = _apilib.Url +
+                string.Format(FileUploadDownloadConstant.Api.GetFile, "cashinout", fileUrl);
+
+            await JS.InvokeVoidAsync(
+                "downloadFileFromUrl",
+                fileDownloadUrl,
+                "report_mutasi_kas.pdf");
+        }
+    }
+}
+
+<script>
+        window.downloadFileFromUrl = (url, fileName) => {
+        const anchor = document.createElement('a');
+        anchor.href = url;
+        anchor.download = fileName || '';
+        document.body.appendChild(anchor);
+        anchor.click();
+        document.body.removeChild(anchor);
+    };
+</script>

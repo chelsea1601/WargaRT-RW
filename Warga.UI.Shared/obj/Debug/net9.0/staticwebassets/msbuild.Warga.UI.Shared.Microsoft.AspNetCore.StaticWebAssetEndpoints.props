@@ -1,0 +1,340 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/app.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\app.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-u9qEka1auR7E3rd3/8/j8hkQdSOYj9bRJ4nYiFDR1sE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2591"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022u9qEka1auR7E3rd3/8/j8hkQdSOYj9bRJ4nYiFDR1sE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:00:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/app.da95v2qkru.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\app.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"da95v2qkru"},{"Name":"integrity","Value":"sha256-u9qEka1auR7E3rd3/8/j8hkQdSOYj9bRJ4nYiFDR1sE="},{"Name":"label","Value":"_content/Warga.UI.Shared/app.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2591"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022u9qEka1auR7E3rd3/8/j8hkQdSOYj9bRJ4nYiFDR1sE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:00:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/bootstrap/bootstrap.min.6gzpyzhau4.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\bootstrap\bootstrap.min.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"6gzpyzhau4"},{"Name":"integrity","Value":"sha256-SiIVMGgRhdXjKSTIddX7mh9IbOXVcwQWc7/p4nS6D/0="},{"Name":"label","Value":"_content/Warga.UI.Shared/bootstrap/bootstrap.min.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"162726"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022SiIVMGgRhdXjKSTIddX7mh9IbOXVcwQWc7/p4nS6D/0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:00:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/bootstrap/bootstrap.min.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\bootstrap\bootstrap.min.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-SiIVMGgRhdXjKSTIddX7mh9IbOXVcwQWc7/p4nS6D/0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"162726"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022SiIVMGgRhdXjKSTIddX7mh9IbOXVcwQWc7/p4nS6D/0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:00:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/bootstrap/bootstrap.min.css.8inm30yfxf.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\bootstrap\bootstrap.min.css.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"8inm30yfxf"},{"Name":"integrity","Value":"sha256-gBwg2tmA0Ci2u54gMF1jNCVku6vznarkLS6D76htNNQ="},{"Name":"label","Value":"_content/Warga.UI.Shared/bootstrap/bootstrap.min.css.map"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"449111"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022gBwg2tmA0Ci2u54gMF1jNCVku6vznarkLS6D76htNNQ=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:00:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/bootstrap/bootstrap.min.css.map">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\bootstrap\bootstrap.min.css.map'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-gBwg2tmA0Ci2u54gMF1jNCVku6vznarkLS6D76htNNQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"449111"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022gBwg2tmA0Ci2u54gMF1jNCVku6vznarkLS6D76htNNQ=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:00:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/css.l7nvn30y4i.zip">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css.zip'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"l7nvn30y4i"},{"Name":"integrity","Value":"sha256-v5W76aYm1M/3w4udYifg\u002Bt1RYe1bDDQFu9zWvYNQaw0="},{"Name":"label","Value":"_content/Warga.UI.Shared/css.zip"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"110797"},{"Name":"Content-Type","Value":"application/x-zip-compressed"},{"Name":"ETag","Value":"\u0022v5W76aYm1M/3w4udYifg\u002Bt1RYe1bDDQFu9zWvYNQaw0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:48:14 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/css.zip">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css.zip'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-v5W76aYm1M/3w4udYifg\u002Bt1RYe1bDDQFu9zWvYNQaw0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"110797"},{"Name":"Content-Type","Value":"application/x-zip-compressed"},{"Name":"ETag","Value":"\u0022v5W76aYm1M/3w4udYifg\u002Bt1RYe1bDDQFu9zWvYNQaw0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:48:14 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/css/kendo-default-main-min.5ub3k81a39.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\kendo-default-main-min.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"5ub3k81a39"},{"Name":"integrity","Value":"sha256-raK8nd8vgk4X3zeci4z0aIfTJEw4176NT/uXFrPMDpE="},{"Name":"label","Value":"_content/Warga.UI.Shared/css/kendo-default-main-min.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"646506"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022raK8nd8vgk4X3zeci4z0aIfTJEw4176NT/uXFrPMDpE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:48:32 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/css/kendo-default-main-min.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\kendo-default-main-min.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-raK8nd8vgk4X3zeci4z0aIfTJEw4176NT/uXFrPMDpE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"646506"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022raK8nd8vgk4X3zeci4z0aIfTJEw4176NT/uXFrPMDpE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:48:32 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/favicon.ifv42okdf2.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\favicon.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ifv42okdf2"},{"Name":"integrity","Value":"sha256-4mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg="},{"Name":"label","Value":"_content/Warga.UI.Shared/favicon.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1148"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u00224mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:00:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/favicon.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\favicon.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-4mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1148"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u00224mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:00:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/images/Logo-removebg-preview.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Logo-removebg-preview.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-VHzIcPyOlIQN7RBY5DKs\u002BBoeH49gHIGfFtNeKGIiEag="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"68060"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022VHzIcPyOlIQN7RBY5DKs\u002BBoeH49gHIGfFtNeKGIiEag=\u0022"},{"Name":"Last-Modified","Value":"Fri, 05 Jun 2026 15:06:03 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/images/Logo-removebg-preview.sa5ihwee51.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Logo-removebg-preview.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"sa5ihwee51"},{"Name":"integrity","Value":"sha256-VHzIcPyOlIQN7RBY5DKs\u002BBoeH49gHIGfFtNeKGIiEag="},{"Name":"label","Value":"_content/Warga.UI.Shared/images/Logo-removebg-preview.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"68060"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022VHzIcPyOlIQN7RBY5DKs\u002BBoeH49gHIGfFtNeKGIiEag=\u0022"},{"Name":"Last-Modified","Value":"Fri, 05 Jun 2026 15:06:03 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/images/Logo.40lb3bkz6p.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Logo.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"40lb3bkz6p"},{"Name":"integrity","Value":"sha256-7NH7QLk3\u002BnO3hT12ysrCDpigPHcl1Wtmjhd1o85\u002BP4s="},{"Name":"label","Value":"_content/Warga.UI.Shared/images/Logo.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"43923"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u00227NH7QLk3\u002BnO3hT12ysrCDpigPHcl1Wtmjhd1o85\u002BP4s=\u0022"},{"Name":"Last-Modified","Value":"Fri, 05 Jun 2026 14:51:48 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/images/Logo.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Logo.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-7NH7QLk3\u002BnO3hT12ysrCDpigPHcl1Wtmjhd1o85\u002BP4s="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"43923"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u00227NH7QLk3\u002BnO3hT12ysrCDpigPHcl1Wtmjhd1o85\u002BP4s=\u0022"},{"Name":"Last-Modified","Value":"Fri, 05 Jun 2026 14:51:48 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib.g5k77nfwzf.zip">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib.zip'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"g5k77nfwzf"},{"Name":"integrity","Value":"sha256-PIvpyCubdO64h0xYBG9gE6EW4nvR5w/z8tcOtKWFgSc="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib.zip"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1799886"},{"Name":"Content-Type","Value":"application/x-zip-compressed"},{"Name":"ETag","Value":"\u0022PIvpyCubdO64h0xYBG9gE6EW4nvR5w/z8tcOtKWFgSc=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:40:46 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib.zip">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib.zip'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-PIvpyCubdO64h0xYBG9gE6EW4nvR5w/z8tcOtKWFgSc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1799886"},{"Name":"Content-Type","Value":"application/x-zip-compressed"},{"Name":"ETag","Value":"\u0022PIvpyCubdO64h0xYBG9gE6EW4nvR5w/z8tcOtKWFgSc=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:40:46 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-main-dark.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\bootstrap-main-dark.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-8RWWiKMwKSEvFMe6a17luQe1VZyTubfqfXVNNiU81lU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"687836"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00228RWWiKMwKSEvFMe6a17luQe1VZyTubfqfXVNNiU81lU=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-main-dark.d1c0hyei9v.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\bootstrap-main-dark.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"d1c0hyei9v"},{"Name":"integrity","Value":"sha256-8RWWiKMwKSEvFMe6a17luQe1VZyTubfqfXVNNiU81lU="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-main-dark.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"687836"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00228RWWiKMwKSEvFMe6a17luQe1VZyTubfqfXVNNiU81lU=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-main.32pmcnluww.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\bootstrap-main.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"32pmcnluww"},{"Name":"integrity","Value":"sha256-pb\u002BP5FcZSdL6W2P7wnz1\u002B4TkvxMWif3uW\u002Bgpg39tZD0="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-main.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"687882"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022pb\u002BP5FcZSdL6W2P7wnz1\u002B4TkvxMWif3uW\u002Bgpg39tZD0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-main.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\bootstrap-main.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-pb\u002BP5FcZSdL6W2P7wnz1\u002B4TkvxMWif3uW\u002Bgpg39tZD0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"687882"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022pb\u002BP5FcZSdL6W2P7wnz1\u002B4TkvxMWif3uW\u002Bgpg39tZD0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-nordic.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\bootstrap-nordic.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Wjq9ujIhIVq8xkncmQ\u002BB\u002BMPFM\u002Btix/mbLb1Z\u002Bk5g\u002BSE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"686311"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022Wjq9ujIhIVq8xkncmQ\u002BB\u002BMPFM\u002Btix/mbLb1Z\u002Bk5g\u002BSE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-nordic.qfrzstute6.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\bootstrap-nordic.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"qfrzstute6"},{"Name":"integrity","Value":"sha256-Wjq9ujIhIVq8xkncmQ\u002BB\u002BMPFM\u002Btix/mbLb1Z\u002Bk5g\u002BSE="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-nordic.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"686311"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022Wjq9ujIhIVq8xkncmQ\u002BB\u002BMPFM\u002Btix/mbLb1Z\u002Bk5g\u002BSE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-urban.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\bootstrap-urban.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Ljd84CHsiYZ82ZjMReVRuZ\u002BXMhNVG61cu9RftHavLNk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"686311"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022Ljd84CHsiYZ82ZjMReVRuZ\u002BXMhNVG61cu9RftHavLNk=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-urban.uofz17u0vv.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\bootstrap-urban.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"uofz17u0vv"},{"Name":"integrity","Value":"sha256-Ljd84CHsiYZ82ZjMReVRuZ\u002BXMhNVG61cu9RftHavLNk="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-urban.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"686311"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022Ljd84CHsiYZ82ZjMReVRuZ\u002BXMhNVG61cu9RftHavLNk=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-vintage.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\bootstrap-vintage.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-nUErbRbVsbXcvHaY2V3psuHp/Il9SE/JnsLK\u002BTNspCE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"686311"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022nUErbRbVsbXcvHaY2V3psuHp/Il9SE/JnsLK\u002BTNspCE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-vintage.nji2wx3a83.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\bootstrap-vintage.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"nji2wx3a83"},{"Name":"integrity","Value":"sha256-nUErbRbVsbXcvHaY2V3psuHp/Il9SE/JnsLK\u002BTNspCE="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/bootstrap-vintage.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"686311"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022nUErbRbVsbXcvHaY2V3psuHp/Il9SE/JnsLK\u002BTNspCE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-main-dark.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-main-dark.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-aPl2VvbtaqcgK0\u002BaQDQz\u002BglCOEjyUZf28BgvSoFqlcI="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"675972"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022aPl2VvbtaqcgK0\u002BaQDQz\u002BglCOEjyUZf28BgvSoFqlcI=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-main-dark.srwm6xgf31.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-main-dark.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"srwm6xgf31"},{"Name":"integrity","Value":"sha256-aPl2VvbtaqcgK0\u002BaQDQz\u002BglCOEjyUZf28BgvSoFqlcI="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-main-dark.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"675972"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022aPl2VvbtaqcgK0\u002BaQDQz\u002BglCOEjyUZf28BgvSoFqlcI=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-main.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-main.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-KC2h6Cr6JZ92qgGefZAR136PNn6USB1NqE4SZyFII8Q="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"675104"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022KC2h6Cr6JZ92qgGefZAR136PNn6USB1NqE4SZyFII8Q=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-main.sf7qxdrzdk.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-main.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"sf7qxdrzdk"},{"Name":"integrity","Value":"sha256-KC2h6Cr6JZ92qgGefZAR136PNn6USB1NqE4SZyFII8Q="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-main.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"675104"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022KC2h6Cr6JZ92qgGefZAR136PNn6USB1NqE4SZyFII8Q=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-nordic.1yv9xznlx9.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-nordic.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"1yv9xznlx9"},{"Name":"integrity","Value":"sha256-BxkMnkH0Nw/HDVaQ0UHz1K/CkStTsaDg8aSaKSYJc7A="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-nordic.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"674818"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022BxkMnkH0Nw/HDVaQ0UHz1K/CkStTsaDg8aSaKSYJc7A=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-nordic.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-nordic.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-BxkMnkH0Nw/HDVaQ0UHz1K/CkStTsaDg8aSaKSYJc7A="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"674818"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022BxkMnkH0Nw/HDVaQ0UHz1K/CkStTsaDg8aSaKSYJc7A=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-ocean-blue-a11y.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-ocean-blue-a11y.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ptwkHeBEYUV9LqoA4Q4izcqKcZQCNq4TaFLctqP0R4c="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"671408"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022ptwkHeBEYUV9LqoA4Q4izcqKcZQCNq4TaFLctqP0R4c=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-ocean-blue-a11y.eqrtvf9c73.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-ocean-blue-a11y.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"eqrtvf9c73"},{"Name":"integrity","Value":"sha256-ptwkHeBEYUV9LqoA4Q4izcqKcZQCNq4TaFLctqP0R4c="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-ocean-blue-a11y.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"671408"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022ptwkHeBEYUV9LqoA4Q4izcqKcZQCNq4TaFLctqP0R4c=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-ocean-blue.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-ocean-blue.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-BWILLInkHXIY4VnCPj1BDJ6A4jLrXnVwQTCN9hCYaKk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"674753"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022BWILLInkHXIY4VnCPj1BDJ6A4jLrXnVwQTCN9hCYaKk=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-ocean-blue.lo909edrff.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-ocean-blue.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"lo909edrff"},{"Name":"integrity","Value":"sha256-BWILLInkHXIY4VnCPj1BDJ6A4jLrXnVwQTCN9hCYaKk="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-ocean-blue.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"674753"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022BWILLInkHXIY4VnCPj1BDJ6A4jLrXnVwQTCN9hCYaKk=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-purple.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-purple.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-DS8A99xIMaAWPihG9CXpiY9dkqFYWLDbaliAX0gEkn0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"674818"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022DS8A99xIMaAWPihG9CXpiY9dkqFYWLDbaliAX0gEkn0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-purple.toh2tj4nhq.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-purple.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"toh2tj4nhq"},{"Name":"integrity","Value":"sha256-DS8A99xIMaAWPihG9CXpiY9dkqFYWLDbaliAX0gEkn0="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-purple.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"674818"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022DS8A99xIMaAWPihG9CXpiY9dkqFYWLDbaliAX0gEkn0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-turquoise.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-turquoise.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-WNL0HADWK0a8pxle2i/Kvnvo3X\u002BW1o8ZnACSlbPvtvo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"674818"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022WNL0HADWK0a8pxle2i/Kvnvo3X\u002BW1o8ZnACSlbPvtvo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-turquoise.waeph2mbwi.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\default-turquoise.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"waeph2mbwi"},{"Name":"integrity","Value":"sha256-WNL0HADWK0a8pxle2i/Kvnvo3X\u002BW1o8ZnACSlbPvtvo="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-turquoise.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"674818"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022WNL0HADWK0a8pxle2i/Kvnvo3X\u002BW1o8ZnACSlbPvtvo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/fluent-main.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\fluent-main.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-3MuHxn3ch3mOW6PGuLztSvgkN5MVgemkfEb8rjfQUT8="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1072920"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00223MuHxn3ch3mOW6PGuLztSvgkN5MVgemkfEb8rjfQUT8=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/fluent-main.w9gvkn8c98.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\fluent-main.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"w9gvkn8c98"},{"Name":"integrity","Value":"sha256-3MuHxn3ch3mOW6PGuLztSvgkN5MVgemkfEb8rjfQUT8="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/fluent-main.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1072920"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00223MuHxn3ch3mOW6PGuLztSvgkN5MVgemkfEb8rjfQUT8=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-arctic.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\material-arctic.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Ge2hnJlLLgaTRMeM4G3TFaXSBwsa7BycHvJjHSNG1\u002Bk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"750449"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022Ge2hnJlLLgaTRMeM4G3TFaXSBwsa7BycHvJjHSNG1\u002Bk=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-arctic.rfbsmdkern.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\material-arctic.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"rfbsmdkern"},{"Name":"integrity","Value":"sha256-Ge2hnJlLLgaTRMeM4G3TFaXSBwsa7BycHvJjHSNG1\u002Bk="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-arctic.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"750449"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022Ge2hnJlLLgaTRMeM4G3TFaXSBwsa7BycHvJjHSNG1\u002Bk=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-lime-dark.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\material-lime-dark.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-xrRZwUBp09xm/VC2U5cYEee5ellP7QG2u9\u002Bk3eaZhMY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"746585"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022xrRZwUBp09xm/VC2U5cYEee5ellP7QG2u9\u002Bk3eaZhMY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-lime-dark.umldeyr7lw.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\material-lime-dark.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"umldeyr7lw"},{"Name":"integrity","Value":"sha256-xrRZwUBp09xm/VC2U5cYEee5ellP7QG2u9\u002Bk3eaZhMY="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-lime-dark.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"746585"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022xrRZwUBp09xm/VC2U5cYEee5ellP7QG2u9\u002Bk3eaZhMY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-main-dark.68ew9dfdkr.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\material-main-dark.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"68ew9dfdkr"},{"Name":"integrity","Value":"sha256-\u002BsIMwm0ZztOZ\u002B\u002B5dlssKIv/c5YY9EIWSjTo3OeqENMU="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-main-dark.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"745552"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022\u002BsIMwm0ZztOZ\u002B\u002B5dlssKIv/c5YY9EIWSjTo3OeqENMU=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-main-dark.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\material-main-dark.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-\u002BsIMwm0ZztOZ\u002B\u002B5dlssKIv/c5YY9EIWSjTo3OeqENMU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"745552"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022\u002BsIMwm0ZztOZ\u002B\u002B5dlssKIv/c5YY9EIWSjTo3OeqENMU=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-main.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\material-main.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-3gS2z0ElxCmJ7AzdU/0u5R19rUPpCCQ6OGtTzC/mMvo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"744744"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00223gS2z0ElxCmJ7AzdU/0u5R19rUPpCCQ6OGtTzC/mMvo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-main.qyw1yn4hy7.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\material-main.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"qyw1yn4hy7"},{"Name":"integrity","Value":"sha256-3gS2z0ElxCmJ7AzdU/0u5R19rUPpCCQ6OGtTzC/mMvo="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-main.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"744744"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00223gS2z0ElxCmJ7AzdU/0u5R19rUPpCCQ6OGtTzC/mMvo=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-nova.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\material-nova.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-XQYk/d6QSqNzZ7BVbG\u002BVTw8t3yiG0g4sFPczL1ydxrs="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"750449"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022XQYk/d6QSqNzZ7BVbG\u002BVTw8t3yiG0g4sFPczL1ydxrs=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-nova.hndlqtynq1.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\blazor-ui\swatches\material-nova.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"hndlqtynq1"},{"Name":"integrity","Value":"sha256-XQYk/d6QSqNzZ7BVbG\u002BVTw8t3yiG0g4sFPczL1ydxrs="},{"Name":"label","Value":"_content/Warga.UI.Shared/lib/blazor-ui/swatches/material-nova.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"750449"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022XQYk/d6QSqNzZ7BVbG\u002BVTw8t3yiG0g4sFPczL1ydxrs=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Jun 2026 12:41:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/Warga.UI.Shared.bundle.scp.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Warga.UI.Shared.lwq3xdb4zl.bundle.scp.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-9W\u002BABRilN0YH5SY8sObAFo\u002BkDWmfkl3ifCRclYcrhMY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5920"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00229W\u002BABRilN0YH5SY8sObAFo\u002BkDWmfkl3ifCRclYcrhMY=\u0022"},{"Name":"Last-Modified","Value":"Sun, 07 Jun 2026 15:17:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Warga.UI.Shared/Warga.UI.Shared.lwq3xdb4zl.bundle.scp.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Warga.UI.Shared.lwq3xdb4zl.bundle.scp.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"lwq3xdb4zl"},{"Name":"integrity","Value":"sha256-9W\u002BABRilN0YH5SY8sObAFo\u002BkDWmfkl3ifCRclYcrhMY="},{"Name":"label","Value":"_content/Warga.UI.Shared/Warga.UI.Shared.bundle.scp.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5920"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00229W\u002BABRilN0YH5SY8sObAFo\u002BkDWmfkl3ifCRclYcrhMY=\u0022"},{"Name":"Last-Modified","Value":"Sun, 07 Jun 2026 15:17:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

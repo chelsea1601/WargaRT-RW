@@ -1,0 +1,49 @@
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\bootstrap-vintage.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\default-nordic.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\material-main-dark.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\bootstrap-main-dark.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\default-purple.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\bootstrap-nordic.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\default-turquoise.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\bootstrap\bootstrap.min.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\default-ocean-blue.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\fluent-main.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\default-main.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\bootstrap-main.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\bootstrap-urban.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\app.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\default-ocean-blue-a11y.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\css\kendo-default-main-min.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\bootstrap\bootstrap.min.css.map
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\default-main-dark.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\material-arctic.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\material-nova.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\material-main.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI.Shared\wwwroot\lib\blazor-ui\swatches\material-lime-dark.css
+wwwroot\app.css
+wwwroot\bootstrap\bootstrap.min.css
+wwwroot\bootstrap\bootstrap.min.css.map
+wwwroot\css.zip
+wwwroot\css\kendo-default-main-min.css
+wwwroot\favicon.png
+wwwroot\images\Logo.png
+wwwroot\images\Logo-removebg-preview.png
+wwwroot\lib.zip
+wwwroot\lib\blazor-ui\swatches\bootstrap-main.css
+wwwroot\lib\blazor-ui\swatches\bootstrap-main-dark.css
+wwwroot\lib\blazor-ui\swatches\bootstrap-nordic.css
+wwwroot\lib\blazor-ui\swatches\bootstrap-urban.css
+wwwroot\lib\blazor-ui\swatches\bootstrap-vintage.css
+wwwroot\lib\blazor-ui\swatches\default-main.css
+wwwroot\lib\blazor-ui\swatches\default-main-dark.css
+wwwroot\lib\blazor-ui\swatches\default-nordic.css
+wwwroot\lib\blazor-ui\swatches\default-ocean-blue.css
+wwwroot\lib\blazor-ui\swatches\default-ocean-blue-a11y.css
+wwwroot\lib\blazor-ui\swatches\default-purple.css
+wwwroot\lib\blazor-ui\swatches\default-turquoise.css
+wwwroot\lib\blazor-ui\swatches\fluent-main.css
+wwwroot\lib\blazor-ui\swatches\material-arctic.css
+wwwroot\lib\blazor-ui\swatches\material-lime-dark.css
+wwwroot\lib\blazor-ui\swatches\material-main.css
+wwwroot\lib\blazor-ui\swatches\material-main-dark.css
+wwwroot\lib\blazor-ui\swatches\material-nova.css

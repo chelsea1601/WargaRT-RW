@@ -1,0 +1,152 @@
+﻿@page "/Login"
+
+@inject HttpClient _svcHttpCLient
+@inject NavigationManager _navigationManager
+@inject ApiLib _apiLib
+
+<PageTitle>Login</PageTitle>
+
+<div class="login-container">
+    <div class="login-card shadow-lg">
+        <div class="login-header text-center">
+            <i class="bi bi-person-circle login-icon"></i>
+            <h3 class="mt-2 fw-bold text-dark">Aplikasi Sistem RT</h3>
+            <p class="text-muted small">Silakan masuk menggunakan akun pengurus atau warga</p>
+        </div>
+
+        <TelerikForm Model="_login" OnValidSubmit="OnValidSubmitHandler">
+            <FormValidation>
+                <TelerikValidationSummary />
+                <DataAnnotationsValidator />
+            </FormValidation>
+            <FormItems>
+                <div class="mb-3">
+                    <label class="form-label fw-semibold text-secondary">Username</label>
+                    <div class="input-group-custom">
+                        <TelerikTextBox @bind-Value="_login!.szUserId" Width="100%" Class="p-2" />
+
+                        <TelerikValidationMessage For="@(() => _login.szUserId)" />
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label fw-semibold text-secondary">Password</label>
+                    <div class="input-group-custom">
+                        <TelerikTextBox @bind-Value="_login!.szPassword" Password="true" Width="100%" Class="p-2" />
+
+                        <TelerikValidationMessage For="@(() => _login.szPassword)" />
+                    </div>
+                </div>
+            </FormItems>
+
+            <FormButtons>
+                <div class="w-100 d-flex flex-column gap-2 mt-2">
+                    <button type="submit" class="btn btn-primary w-100 py-2 fw-bold btn-login shadow-sm">
+                        <i class="bi bi-box-arrow-in-right me-2"></i>Login
+                    </button>
+
+                    <div class="d-flex align-items-center my-2">
+                        <hr class="flex-grow-1 my-0 text-muted" style="opacity: 0.2;" />
+                        <span class="mx-2 extra-small text-muted text-uppercase fw-bold" style="font-size: 0.7rem; letter-spacing: 0.5px;">Atau</span>
+                        <hr class="flex-grow-1 my-0 text-muted" style="opacity: 0.2;" />
+                    </div>
+
+                    <button type="button" class="btn btn-outline-primary w-100 py-2 fw-bold btn-register" @onclick="RegisterHandler">
+                        <i class="bi bi-person-plus me-2"></i>Register
+                    </button>
+                </div>
+            </FormButtons>
+            @* <FormButtons>
+                <button type="submit" class="btn btn-primary w-100 py-2 fw-bold btn-login shadow-sm">
+                    Login
+                </button>
+                <button type="button" class="btn btn-primary w-100 py-2 fw-bold btn-login shadow-sm" onclick="RegisterHandler">
+                    Register
+                </button>
+                <TelerikButton ButtonType="ButtonType.Button" OnClick="RegisterHandler">Register</TelerikButton>
+            </FormButtons> *@
+        </TelerikForm>
+    </div>
+</div>
+
+<style>
+    .login-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 80vh;
+        background-color: #f8f9fa;
+    }
+
+    .login-card {
+        background: #ffffff;
+        padding: 2.5rem;
+        border-radius: 16px;
+        width: 100%;
+        max-width: 420px;
+        border: 1px solid rgba(0,0,0,.05);
+    }
+
+    .login-header {
+        margin-bottom: 2rem;
+    }
+
+    .login-icon {
+        font-size: 3.5rem;
+        color: #0d6efd;
+    }
+
+    .btn-login {
+        background-color: #0d6efd;
+        border: none;
+        border-radius: 8px;
+        transition: all 0.2s ease-in-out;
+    }
+
+        .btn-login:hover {
+            background-color: #0b5ed7;
+            transform: translateY(-1px);
+        }
+
+    .k-textbox {
+        border-radius: 6px !important;
+    }
+</style>
+
+@code {
+    [CascadingParameter] MainLayout? _main { get; set; }
+    [CascadingParameter] DialogFactory? _dig { get; set; }
+    private LoginData? _login { get; set; } = new();
+
+    private async Task OnValidSubmitHandler()
+    {
+        try
+        {
+            var result = await _apiLib.MyPostApi<LoginResponse>(AuthConstant.Api.Login, _login!);
+            if (result != null)
+            {
+                await _apiLib.SaveToken(result.szToken, result.user!);
+                _navigationManager.NavigateTo("/dashboard");
+            }
+        }
+        catch (Exception ex)
+        {
+            await _dig!.AlertAsync(ex.Message);
+        }
+
+        await Task.CompletedTask;
+    }
+
+    private async Task RegisterHandler()
+    {
+        try
+        {
+            await _apiLib.MyPostApi<UserData>(AuthConstant.Api.Register, _login!);
+            await _dig!.AlertAsync("Register Berhasil, silahkan Login Kembali");
+        }
+        catch(Exception ex)
+        {
+            await _dig!.AlertAsync(ex.Message);
+        }
+    }
+}

@@ -1,0 +1,146 @@
+﻿@page "/info/edit/{gdId:guid?}"
+@inject ApiLib _apiLib
+
+<h3>Info Edit</h3>
+
+<TelerikForm Model="_model">
+    <FormItems>
+        <FormItem>
+            <Template>
+                <label>Deskripsi</label>
+                <TelerikTextBox @bind-Value="_model!.szDescription"></TelerikTextBox>
+            </Template>
+        </FormItem>
+        <FormItem>
+            <Template>
+                <TelerikUpload
+                    OnSuccess="OnSuccesHandler"
+                    Multiple="false"
+                    AutoUpload="true"
+                    SaveUrl="@_szSaveUrl"
+                    AllowedExtensions="@_AllowedExtension"
+                    MaxFileSize="@FileUploadDownloadConstant.MaxFileSize"
+                    OnUpload="OnUploadHanlder">
+
+                </TelerikUpload>
+                <div style="width:500px; height:300px;">
+                    <img src="@_szImageUrl" style="width:100%;height:100%;"/>
+                </div>
+            </Template>
+        </FormItem>
+    </FormItems>
+
+    <FormButtons>
+
+    </FormButtons>
+</TelerikForm>
+
+<div>
+    <TelerikButton ButtonType="ButtonType.Button" onclick="GoBackHandler" Icon="@SvgIcon.ArrowLeft"></TelerikButton>
+    <TelerikButton ButtonType="ButtonType.Button" onclick="SaveHandler" Icon="@SvgIcon.Save"></TelerikButton>
+    <TelerikButton ButtonType="ButtonType.Button" onclick="DeleteHandler" Icon="@SvgIcon.Trash"></TelerikButton>
+</div>
+
+
+@code {
+    [CascadingParameter] MainLayout? _main { get; set; }
+    [CascadingParameter] DialogFactory? _dig { get; set; }
+
+    [Parameter] public Guid? gdId { get; set; }
+
+    private InfoData? _model { set; get; } = default!;
+
+    private string _szSaveUrl { get; set; } = default!;
+    private List<string> _AllowedExtension { set; get; } = new List<string>()
+    {
+        ".png", ".jpg", ".webp", ".jpeg"
+    };
+    private string _szImageUrl { set; get; } = default!;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await pInitUi();
+    }
+
+    private async Task pInitUi()
+    {
+        _szSaveUrl = $"{_apiLib.Url}{FileUploadDownloadConstant.Api.saveUrl}";
+
+        _model = new InfoData();
+        _model.gdId = gdId.GetValueOrDefault();
+        //check is guid exist or not
+        var url = string.Format(InfoConstant.Api.IsExist, gdId);
+        var bIsExist = await _apiLib.MyGetApi<bool>(url);
+        if (!bIsExist)
+        {
+            //do nothing
+        }
+        else
+        {
+            // get existing data
+            _model = await _apiLib.MyGetApi<InfoData?>(string.Format(InfoConstant.Api.Get, gdId));
+        }
+        _szImageUrl = $"{_apiLib.Url}{string.Format(FileUploadDownloadConstant.Api.GetImage, "info", _model!.gdImageId + ".png")}";
+        await Task.CompletedTask;
+    }
+
+    private async Task SaveHandler()
+    {
+        try
+        {
+            var url = string.Format(InfoConstant.Api.IsExist, _model!.gdId);
+            var bIsExist = await _apiLib.MyGetApi<bool>(url);
+            if (bIsExist)
+            {
+                //call Update
+                await _apiLib.MyUpdateApi<InfoData>(InfoConstant.Api.Update, _model);
+                await _dig!.AlertAsync("Data Berhasil DiUbah");
+            }
+            else
+            {
+                //call Create
+                await _apiLib.MyPostApi<InfoData>(InfoConstant.Api.create, _model);
+                await _dig!.AlertAsync("Data Berhasil Disimpan");
+            }
+            await _main!.GoBack();
+        }
+        catch (Exception ex)
+        {
+            await _dig!.AlertAsync(ex.Message);
+        }
+    }
+
+    private async Task DeleteHandler()
+    {
+        try
+        {
+            await _apiLib.MyDeleteApi(string.Format(InfoConstant.Api.Delete, _model!.gdId));
+            await _dig!.AlertAsync("Data Berhasil Dihapus");
+            await _main!.GoBack();
+        }
+        catch (Exception ex)
+        {
+            await _dig!.AlertAsync(ex.Message);
+        }
+    }
+
+    private async Task OnUploadHanlder(UploadEventArgs args)
+    {
+        _model!.gdImageId = Guid.NewGuid();
+        args.RequestData.Add("szUploadType", "info");
+        args.RequestData.Add("szFileName", $"{_model!.gdImageId}.png");
+
+        await Task.CompletedTask;
+    }
+
+    private async Task OnSuccesHandler(UploadSuccessEventArgs args)
+    {
+        _szImageUrl = $"{_apiLib.Url}{string.Format(FileUploadDownloadConstant.Api.GetImage, "info", _model!.gdImageId + ".png")}";
+        await Task.CompletedTask;
+    }
+
+    private async Task GoBackHandler()
+    {
+        await _main!.GoBack();
+    }
+}

@@ -1,0 +1,70 @@
+﻿@page "/user"
+@inject ApiLib _apiLib
+@inject NavigationManager _navigation
+
+<PageTitle>User</PageTitle>
+
+<div class="container-fluid p-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h3 class="fw-bold text-dark mb-1">Data User</h3>
+            <p class="text-muted small mb-0">Kelola akun dan kredensial pengguna sistem</p>
+        </div>
+        <TelerikButton OnClick="AddNewDataHandler"
+                       ThemeColor="@ThemeConstants.Button.ThemeColor.Primary"
+                       Icon="@SvgIcon.Plus">
+            Tambah User
+        </TelerikButton>
+    </div>
+
+    <div class="card border-0 shadow-sm p-3">
+        <TelerikGrid Data="_models" PageSize="20" Pageable="true" FilterMode="GridFilterMode.FilterRow">
+            <GridColumns>
+                <GridColumn Field="@(nameof(UserData.szUserId))" Title="Username">
+                    <Template>
+                        @{
+                            var item = context as UserData;
+                        }
+                        <TelerikButton OnClick="() => EditDataHandler(item)"
+                                       ButtonType="ButtonType.Button"
+                                       FillMode="@ThemeConstants.Button.FillMode.Link"
+                                       Class="fw-bold text-decoration-none">
+                            @item!.szUserId
+                        </TelerikButton>
+                    </Template>
+                </GridColumn>
+                <GridColumn Field="@(nameof(UserData.szPassword))" Title="Password">
+                    <Template>
+                        <span class="text-muted font-monospace small">••••••••</span>
+                    </Template>
+                </GridColumn>
+                <GridColumn Field="@(nameof(UserData.szUserType))" Title="Tipe User">
+                    
+                </GridColumn>
+            </GridColumns>
+        </TelerikGrid>
+    </div>
+</div>
+
+@code {
+    [CascadingParameter] MainLayout? _main { get; set; }
+    [CascadingParameter] DialogFactory? _dig { get; set; }
+    private List<UserData> _models { set; get; } = new();
+
+    protected override async Task OnInitializedAsync() => await pInitUi();
+
+    private async Task pInitUi()
+    {
+        try
+        {
+            _models = await _apiLib.MyGetApi<List<UserData>>(UserConstant.Api.GetList) ?? new();
+        }
+        catch (Exception ex)
+        {
+            await _dig!.AlertAsync(ex.Message);
+        }
+    }
+
+    private void AddNewDataHandler() => _navigation.NavigateTo($"/user/edit/{Guid.NewGuid()}");
+    private void EditDataHandler(UserData? item) => _navigation.NavigateTo($"/user/edit/{item!.gdId}");
+}

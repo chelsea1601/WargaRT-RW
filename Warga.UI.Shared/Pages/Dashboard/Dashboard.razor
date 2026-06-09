@@ -1,0 +1,199 @@
+﻿@page "/dashboard"
+@inject NavigationManager _navigationManager
+@inject ApiLib _apiLib
+
+<PageTitle>Dashboard Kas RT</PageTitle>
+
+<TelerikGridLayout>
+    <GridLayoutColumns>
+        @if (_main?.UsingSmallScreen == true)
+        {
+            <GridLayoutColumn Width="1fr" />
+        }
+        else
+        {
+            <GridLayoutColumn Width="1fr" />
+            <GridLayoutColumn Width="1fr" />
+        }
+    </GridLayoutColumns>
+    <GridLayoutItems>
+        <GridLayoutItem>
+        </GridLayoutItem>
+    </GridLayoutItems>
+</TelerikGridLayout>
+
+<div class="dashboard-wrapper animate-fade-in">
+    <div class="dashboard-header mb-4">
+        <div class="d-flex align-items-center gap-3">
+            <div class="header-icon-box shadow-sm">
+                @if (!string.IsNullOrEmpty(_apiLib.UserLogin?.gdId.ToString()))
+                {
+                    <img src="@_szImageUrl" alt="Avatar" class="avatar-user-img" onerror="this.src='_content/Warga.UI.Shared/images/Logo-removebg-preview.png'; this.onerror=null;" />
+                }
+                else
+                {
+                    <i class="bi bi-person-circle text-primary fs-4"></i>
+                }
+            </div>
+            <div>
+                <h3 class="fw-bold text-dark mb-0">Selamat Datang, @_apiLib.UserLogin?.szUserId</h3>
+                <p class="text-muted small mb-0">Pantau ringkasan keuangan dan iuran warga RT hari ini</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="mb-4">
+        <DashboardSaldoKas />
+    </div>
+
+    @if (_agendas != null && _agendas.Any())
+    {
+        <div class="card agenda-card border-0 shadow-sm p-4 rounded-3 bg-white mb-4">
+            <div class="mb-3">
+                <small class="text-muted fw-bold text-uppercase tracking-wide" style="font-size: 0.75rem;">Agenda Kegiatan</small>
+                <h4 class="fw-bold text-dark mt-1 mb-0" style="font-size: 1.25rem;">Aktivitas Bulan Ini</h4>
+            </div>
+
+            <div class="agenda-scroll-area">
+                @foreach (var item in _agendas)
+                {
+                    // HAPUS JUGA <div class="col-12 col-md-6"> agar tingginya menumpuk ke bawah dan memicu scroll
+                    <div class="compact-agenda-item d-flex align-items-center gap-3 p-2 rounded-3 mb-2">
+                        <div class="date-badge text-center flex-shrink-0">
+                            <span class="d-block fw-bold text-dark lh-1" style="font-size: 1.1rem;">@item.dtmAgenda.GetValueOrDefault().ToString("dd")</span>
+                            <small class="text-primary fw-bold text-uppercase" style="font-size: 0.7rem;">@item.dtmAgenda.GetValueOrDefault().ToString("MMM")</small>
+                        </div>
+                        <div class="border-start ps-3 flex-grow-1 text-truncate">
+                            <p class="mb-0 text-dark fw-semibold small text-truncate" title="@item.szDescription">@item.szDescription</p>
+                            <small class="text-muted" style="font-size: 0.7rem;">
+                                <i class="bi bi-clock me-1"></i> @_apiLib.UserLogin?.szUserType - @item.dtmAgenda.GetValueOrDefault().ToString("HH:mm") WIB
+                            </small>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+
+    <div class="row g-4">
+        <div class="col-12 col-lg-7">
+            <div class="chart-container-card shadow-sm h-100">
+                <DashboardSaldoKasByMonth />
+            </div>
+        </div>
+
+        <div class="col-12 col-lg-5">
+            <div class="h-100">
+                <DashboardInfo />
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .dashboard-wrapper {
+        padding: 2rem;
+        background-color: #f8fafc;
+        min-height: 100vh;
+    }
+
+    /* Foto Profil Bulat */
+    .header-icon-box {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        background-color: #e7f0ff;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 2px solid #ffffff;
+        flex-shrink: 0;
+    }
+
+    .avatar-user-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    /* ==========================================
+            RINGKAS & SIMPEL: Agenda Style (Ikut Home)
+           ========================================== */
+    .agenda-card {
+        border-radius: 16px !important;
+    }
+
+    .agenda-scroll-area {
+        max-height: 140px;
+        overflow-y: auto;
+        padding-right: 4px;
+    }
+
+    .compact-agenda-item {
+        background-color: #f8fafc;
+        border: 1px solid #f1f5f9;
+        transition: background-color 0.15s ease;
+    }
+
+        .compact-agenda-item:hover {
+            background-color: #e7f0ff;
+        }
+
+    .date-badge {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        width: 45px;
+        padding: 4px 0;
+    }
+
+    /* Layout Komponen Lain */
+    .chart-container-card {
+        background: #ffffff;
+        border-radius: 16px;
+        padding: 2rem;
+        border: 1px solid rgba(0, 0, 0, 0.04);
+    }
+
+    .animate-fade-in {
+        animation: fadeIn 0.4s ease-out;
+    }
+
+    @@keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Penyesuaian Responsif Android / HP Kecil */
+    @@media (max-width: 576px) {
+        .dashboard-wrapper {
+            padding: 1rem;
+        }
+
+        .dashboard-header h3 {
+            font-size: 1.25rem;
+        }
+    }
+</style>
+
+@code {
+    [CascadingParameter] MainLayout? _main { get; set; }
+    [CascadingParameter] DialogFactory? _dig { get; set; }
+    private List<AgendaData> _agendas { get; set; } = new();
+
+    private string _szImageUrl => $"{_apiLib.Url}{string.Format(FileUploadDownloadConstant.Api.GetImage, "User", _apiLib.UserLogin?.gdId + ".png")}";
+
+    protected override async Task OnInitializedAsync()
+    {
+        _agendas = await _apiLib.MyGetApi<List<AgendaData>>(DashboardConstant.Api.GetDashboardAgendaThisMonthData) ?? new();
+    }
+}

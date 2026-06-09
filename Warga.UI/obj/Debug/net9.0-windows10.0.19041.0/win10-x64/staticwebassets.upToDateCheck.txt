@@ -1,0 +1,4 @@
+wwwroot\app.css
+wwwroot\index.html
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI\wwwroot\app.css
+C:\Users\Chelsea Indra\source\repos\Warga.UI\Warga.UI\wwwroot\index.html

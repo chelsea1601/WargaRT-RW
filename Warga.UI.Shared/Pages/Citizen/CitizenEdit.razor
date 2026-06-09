@@ -1,0 +1,135 @@
+﻿@page "/warga/edit/{gdId:guid?}"
+@inject ApiLib _apiLib
+
+<h3>Warga Edit</h3>
+
+<TelerikForm Model="_model">
+    <FormItems>
+
+        <FormItem>
+            <Template>
+                <label>Nama</label>
+                <TelerikTextBox @bind-Value="_model!.szName"></TelerikTextBox>
+            </Template>
+        </FormItem>
+
+        <FormItem>
+            <Template>
+                <label>NIK</label>
+                <TelerikTextBox @bind-Value="_model!.szNIK"></TelerikTextBox>
+            </Template>
+        </FormItem>
+
+        <FormItem>
+            <Template>
+                <label>No KK</label>
+                <TelerikTextBox @bind-Value="_model!.szNoKK"></TelerikTextBox>
+            </Template>
+        </FormItem>
+
+        <FormItem>
+            <Template>
+                <label>Agama</label>
+                <TelerikComboBox Data="_agamas" 
+                    @bind-Value="_model!.gdAgamaId" 
+                    TextField="@(nameof(AgamaData.szName))" 
+                    ValueField="@(nameof(AgamaData.gdId))">
+
+                </TelerikComboBox>
+            </Template>
+        </FormItem>
+
+    </FormItems>
+
+    <FormButtons>
+
+    </FormButtons>
+</TelerikForm>
+
+<div>
+    <TelerikButton ButtonType="ButtonType.Button" onclick="GoBackHandler" Icon="@SvgIcon.ArrowLeft"></TelerikButton>
+    <TelerikButton ButtonType="ButtonType.Button" onclick="SaveHandler" Icon="@SvgIcon.Save"></TelerikButton>
+    <TelerikButton ButtonType="ButtonType.Button" onclick="DeleteHandler" Icon="@SvgIcon.Trash"></TelerikButton>
+</div>
+
+
+@code {
+    [CascadingParameter] MainLayout? _main { get; set; }
+    [CascadingParameter] DialogFactory? _dig { get; set; }
+
+    [Parameter] public Guid? gdId { get; set; }
+
+    private WargaData? _model { set; get; } = new();
+    private List<AgamaData> _agamas { set; get; } = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        await pInitUi();
+    }
+
+    private async Task pInitUi()
+    {
+        _agamas = await _apiLib.MyGetApi<List<AgamaData>>(AgamaConstant.Api.GetList) ?? new();
+
+        _model = new WargaData();
+        _model.gdId = gdId.GetValueOrDefault();
+        //check is guid exist or not
+        var url = string.Format(WargaConstant.Api.IsExist, gdId);
+        var bIsExist = await _apiLib.MyGetApi<bool>(url);
+        if (!bIsExist)
+        {
+            //do nothing
+        }
+        else
+        {
+            // get existing data 
+            _model = await _apiLib.MyGetApi<WargaData?>(string.Format(WargaConstant.Api.Get, gdId));
+        }
+        await Task.CompletedTask;
+    }
+
+    private async Task SaveHandler()
+    {
+        try
+        {
+            var url = string.Format(WargaConstant.Api.IsExist, _model!.gdId);
+            var bIsExist = await _apiLib.MyGetApi<bool>(url);
+            if (bIsExist)
+            {
+                //call Update
+                await _apiLib.MyUpdateApi<WargaData>(WargaConstant.Api.Update, _model);
+                await _dig!.AlertAsync("Data Berhasil DiUbah");
+            } 
+            else
+            {
+                //call Create
+                await _apiLib.MyPostApi<WargaData>(WargaConstant.Api.create, _model);
+                await _dig!.AlertAsync("Data Berhasil Disimpan");
+            }
+            await _main!.GoBack();
+        }
+        catch(Exception ex)
+        {
+            await _dig!.AlertAsync(ex.Message);
+        }
+    }
+
+    private async Task DeleteHandler()
+    {
+        try
+        {
+            await _apiLib.MyDeleteApi(string.Format(WargaConstant.Api.Delete, _model!.gdId));
+            await _dig!.AlertAsync("Data Berhasil Dihapus");
+            await _main!.GoBack();
+        }
+        catch(Exception ex)
+        {
+            await _dig!.AlertAsync(ex.Message);
+        }
+    }
+
+    private async Task GoBackHandler()
+    {
+        await _main!.GoBack();
+    }
+}

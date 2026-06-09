@@ -1,0 +1,137 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\Warga.UI.Shared.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Warga.UI.Shared.lwq3xdb4zl.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\css.zip",
+      "PackagePath": "staticwebassets\\css.zip"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\css\\kendo-default-main-min.css",
+      "PackagePath": "staticwebassets\\css\\kendo-default-main-min.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\images\\Logo-removebg-preview.png",
+      "PackagePath": "staticwebassets\\images\\Logo-removebg-preview.png"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\images\\Logo.png",
+      "PackagePath": "staticwebassets\\images\\Logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib.zip",
+      "PackagePath": "staticwebassets\\lib.zip"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\bootstrap-main-dark.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\bootstrap-main-dark.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\bootstrap-main.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\bootstrap-main.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\bootstrap-nordic.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\bootstrap-nordic.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\bootstrap-urban.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\bootstrap-urban.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\bootstrap-vintage.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\bootstrap-vintage.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\default-main-dark.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\default-main-dark.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\default-main.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\default-main.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\default-nordic.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\default-nordic.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\default-ocean-blue-a11y.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\default-ocean-blue-a11y.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\default-ocean-blue.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\default-ocean-blue.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\default-purple.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\default-purple.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\default-turquoise.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\default-turquoise.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\fluent-main.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\fluent-main.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\material-arctic.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\material-arctic.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\material-lime-dark.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\material-lime-dark.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\material-main-dark.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\material-main-dark.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\material-main.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\material-main.css"
+    },
+    {
+      "Id": "C:\\Users\\Chelsea Indra\\source\\repos\\Warga.UI\\Warga.UI.Shared\\wwwroot\\lib\\blazor-ui\\swatches\\material-nova.css",
+      "PackagePath": "staticwebassets\\lib\\blazor-ui\\swatches\\material-nova.css"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Warga.UI.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Warga.UI.Shared.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.Warga.UI.Shared.props",
+      "PackagePath": "build\\Warga.UI.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.Warga.UI.Shared.props",
+      "PackagePath": "buildMultiTargeting\\Warga.UI.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.Warga.UI.Shared.props",
+      "PackagePath": "buildTransitive\\Warga.UI.Shared.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

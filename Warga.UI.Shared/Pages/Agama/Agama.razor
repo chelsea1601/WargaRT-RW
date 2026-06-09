@@ -1,0 +1,72 @@
+﻿@page "/agama"
+@inject ApiLib _apiLib
+@inject NavigationManager _navigation
+
+<PageTitle>Agama</PageTitle>
+
+<h3>Agama</h3>
+
+<div>
+    <TelerikGrid Data="_models" PageSize="20" Pageable="true" FilterMode=" GridFilterMode.FilterRow">
+        <GridColumns>
+            <GridColumn Field="@(nameof(AgamaData.szName))" Title="Agama">
+                <Template>
+                    @{
+                        var item = context as AgamaData;
+                    }
+
+                    <div>
+                        <TelerikButton OnClick="() => EditDataHandler(item)" ButtonType="ButtonType.Button" FillMode="@ThemeConstants.Button.FillMode.Link">@item!.szName</TelerikButton>
+                    </div>
+                </Template>
+
+            </GridColumn>
+        </GridColumns>
+    </TelerikGrid>
+</div>
+
+<div>
+    <TelerikFloatingActionButton Icon="@SvgIcon.PlusCircle" OnClick="AddNewDataHandler">
+
+    </TelerikFloatingActionButton>
+</div>
+
+@code {
+    [CascadingParameter] MainLayout? _main { get; set; }
+    [CascadingParameter] DialogFactory? _dig { get; set; }
+
+    private List<AgamaData> _models { set; get; } = new();
+
+    //load page for the first time (wagamarm = onLoad)
+    protected override async Task OnInitializedAsync()
+    {
+        await pInitUi();
+    }
+
+    private async Task pInitUi()
+    {
+        try
+        {
+            // get list models/userdata
+            _models = await _apiLib.MyGetApi<List<AgamaData>>(AgamaConstant.Api.GetList) ?? new();
+        }
+        catch (Exception ex)
+        {
+            await _dig!.AlertAsync(ex.Message);
+        }
+    }
+
+    private async Task AddNewDataHandler()
+    {
+        var url = $"/agama/edit/{Guid.NewGuid()}";
+        _navigation.NavigateTo(url);
+        await Task.CompletedTask;
+    }
+
+    private async Task EditDataHandler(AgamaData? item)
+    {
+        var url = $"/agama/edit/{item!.gdId}";
+        _navigation.NavigateTo(url);
+        await Task.CompletedTask;
+    }
+}

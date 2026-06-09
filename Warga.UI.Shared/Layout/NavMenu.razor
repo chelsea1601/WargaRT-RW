@@ -1,0 +1,161 @@
+﻿<div class="brand-sidebar-header navbar navbar-light">
+    <div class="container-fluid d-flex align-items-center gap-2 px-3">
+        <div class="brand-icon-box">
+            <img src="_content/Warga.UI.Shared/images/Logo-removebg-preview.png" alt="Logo" class="brand-logo-img" />
+        </div>
+        <a class="navbar-brand fw-extrabold text-dark tracking-tight" href="">Warga<span class="text-primary">.UI</span></a>
+    </div>
+</div>
+
+<div class="d-flex flex-column w-100 flex-grow-1">
+    <nav class="flex-column custom-nav-list py-3 w-100">
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link-custom" href="Dashboard" Match="NavLinkMatch.All" @onclick="HandleMenuClick">
+                <i class="bi bi-grid-1x2-fill nav-icon-left"></i> <span>Dashboard</span>
+            </NavLink>
+        </div>
+
+        <div class="nav-divider"></div>
+        <small class="nav-group-title px-4 fw-bold">Master Data</small>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link-custom" href="User" @onclick="HandleMenuClick">
+                <i class="bi bi-shield-lock nav-icon-left"></i> <span>Data User</span>
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link-custom" href="Warga" @onclick="HandleMenuClick">
+                <i class="bi bi-people nav-icon-left"></i> <span>Data Warga</span>
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link-custom" href="Agama" @onclick="HandleMenuClick">
+                <i class="bi bi-bookmark-star nav-icon-left"></i> <span>Data Agama</span>
+            </NavLink>
+        </div>
+
+        <div class="nav-divider"></div>
+        <small class="nav-group-title px-4 fw-bold">Informasi & Kas</small>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link-custom" href="Info" @onclick="HandleMenuClick">
+                <i class="bi bi-megaphone nav-icon-left"></i> <span>Pengumuman</span>
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link-custom" href="CashInOut" @onclick="HandleMenuClick">
+                <i class="bi bi-cash-coin nav-icon-left"></i> <span>Cash In Out</span>
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link-custom" href="Agenda" @onclick="HandleMenuClick">
+                <i class="bi bi-cash-coin nav-icon-left"></i> <span>Agenda</span>
+            </NavLink>
+        </div>
+    </nav>
+</div>
+
+<style>
+    .brand-sidebar-header {
+        height: 70px;
+        background-color: #ffffff;
+        border-bottom: 1px solid #f1f5f9;
+    }
+
+    .brand-icon-box {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        background: linear-gradient(135deg, #e7f0ff 0%, #d2e3fc 100%);
+        border-radius: 8px;
+        overflow: hidden;
+        padding: 1px;
+    }
+
+    .brand-logo-img {
+        width: 50px;
+        height: 50px;
+        object-fit: contain;
+    }
+
+    .navbar-brand {
+        font-size: 1.2rem;
+        letter-spacing: -0.5px;
+    }
+
+    .fw-extrabold {
+        font-weight: 800;
+    }
+
+    .nav-group-title {
+        display: block;
+        font-size: 0.7rem;
+        letter-spacing: 0.5px;
+        margin-top: 0.75rem;
+        margin-bottom: 0.5rem;
+        color: #94a3b8;
+        text-transform: uppercase;
+    }
+
+    .nav-divider {
+        height: 1px;
+        background: #f1f5f9;
+        margin: 0.75rem 1.5rem;
+    }
+
+    .nav-link-custom {
+        display: flex;
+        align-items: center;
+        padding: 0.65rem 1rem;
+        color: #64748b !important;
+        border-radius: 10px;
+        text-decoration: none;
+        font-size: 0.9rem;
+        font-weight: 600;
+        transition: all 0.2s ease;
+        margin-bottom: 0.25rem;
+    }
+
+        .nav-link-custom:hover {
+            background-color: #f1f5f9;
+            color: #1e293b !important;
+        }
+
+    .nav-icon-left {
+        font-size: 1.1rem;
+        margin-right: 0.75rem;
+        width: 20px;
+        text-align: center;
+        color: #94a3b8;
+    }
+
+    .nav-link-custom.active {
+        background-color: #e7f0ff !important;
+        color: #0d6efd !important;
+    }
+
+        .nav-link-custom.active .nav-icon-left {
+            color: #0d6efd !important;
+        }
+</style>
+
+@code {
+    [Parameter] public EventCallback OnMenuClick { get; set; }
+    [Parameter] public bool IsMobile { get; set; }
+
+    private async Task HandleMenuClick()
+    {
+        // Jika dibuka di aplikasi Android, panggil event untuk menutup sidebar secara otomatis setelah diklik
+        if (IsMobile)
+        {
+            await OnMenuClick.InvokeAsync();
+        }
+    }
+}

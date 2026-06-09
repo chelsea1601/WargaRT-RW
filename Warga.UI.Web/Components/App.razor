@@ -1,0 +1,34 @@
+﻿@inject IConfiguration Config
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <base href="@BaseHref" />
+    <link rel="stylesheet" href="_content/Warga.UI.Shared/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="_content/Warga.UI.Shared/app.css" />
+    <link rel="stylesheet" href="Warga.UI.Web.styles.css" />
+    <link rel="icon" type="image/png" href="_content/Warga.UI.Shared/favicon.png" />
+    <script src="_content/Telerik.UI.for.Blazor/js/telerik-blazor.js" defer></script>
+    <link rel="stylesheet" href="_content/Warga.UI.Shared/lib/blazor-ui/swatches/default-ocean-blue.css" />
+    <HeadOutlet @rendermode="InteractiveServer" />
+</head>
+
+<body class="k-body">
+    <Routes @rendermode="InteractiveServer" />
+    <script src="_framework/blazor.web.js"></script>
+</body>
+
+</html>
+
+@code {
+    private string BaseHref { get; set; } = default!;
+
+    protected async override Task OnInitializedAsync()
+    {
+        BaseHref = Config["AppSettings:BaseHref"] ?? "/";
+        await Task.CompletedTask;
+    }
+}

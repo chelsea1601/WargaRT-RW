@@ -1,0 +1,139 @@
+﻿@using Warga.UI.Shared.Services
+@inject ApiLib _apiLib
+@inject IFormFactor FormFactor
+
+<div class="info-carousel-container shadow-sm">
+    <div class="d-flex align-items-center gap-2 mb-3 px-1">
+        <i class="bi bi-megaphone-fill text-warning fs-5"></i>
+        <h5 class="fw-bold text-dark mb-0">Pengumuman & Kegiatan Warga</h5>
+    </div>
+
+
+    <TelerikCarousel Width="100%"
+                     Height="420px"
+                     Data="_models"
+                     Class="modern-carousel">
+        <Template>
+            @{
+                var item = context as InfoData;
+                
+            }
+
+            <div class="carousel-card-item">
+                <div class="carousel-image-wrapper">
+                    <img src="@item.ImageUrl" alt="Informasi Warga" class="carousel-img" />
+
+                    <div class="carousel-caption-overlay">
+                        <div class="badge bg-warning text-dark mb-2 fw-bold tracking-wide text-uppercase" style="font-size: 0.65rem;">Info RT</div>
+                        <h5 class="fw-bold text-white mb-0 text-truncate-2">
+                            @item.szDescription
+                        </h5>
+                    </div>
+                </div>
+            </div>
+        </Template>
+    </TelerikCarousel>
+</div>
+
+<style>
+    /* ==========================================
+           CAROUSEL GLASSMORPHISM OVERLAY STYLING
+           ========================================== */
+    .info-carousel-container {
+        background: #ffffff;
+        border-radius: 16px;
+        padding: 1.5rem;
+        border: 1px solid rgba(0, 0, 0, 0.04);
+    }
+
+    /* Hilangkan border kaku default bawaan Telerik Carousel */
+    .modern-carousel.k-carousel {
+        border: none !important;
+        background: transparent !important;
+        border-radius: 12px !important;
+        overflow: hidden;
+    }
+
+    .carousel-card-item {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        background-color: #f1f5f9;
+    }
+
+    .carousel-image-wrapper {
+        width: 100%;
+        height: 100%;
+        position: relative;
+    }
+
+    .carousel-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Gambar akan tercrop proporsional memenuhi area */
+    }
+
+    /* Efek teks melayang transparan di bawah gambar */
+    .carousel-caption-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 2rem 1.5rem 1.5rem 1.5rem;
+        background: linear-gradient(to top, rgba(15, 23, 42, 0.95) 0%, rgba(15, 23, 42, 0.6) 60%, rgba(15, 23, 42, 0) 100%);
+        color: #ffffff;
+    }
+
+    /* Limit teks deskripsi maksimal 2 baris agar tidak merusak layout jika teks kepanjangan */
+    .text-truncate-2 {
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        line-height: 1.4;
+    }
+
+    /* Merapikan Navigasi Bulatan Indicator Telerik */
+    .modern-carousel .k-carousel-navigation {
+        background: rgba(0, 0, 0, 0.2) !important;
+        padding: 6px 12px !important;
+        border-radius: 20px !important;
+        bottom: 15px !important;
+    }
+</style>
+
+@code {
+    private List<InfoData> _models { get; set; } = new();
+    
+
+    protected override async Task OnInitializedAsync()
+    {
+        await pInitUi();
+    }
+
+    private async Task pInitUi()
+    {
+        try
+        {
+            _models = await _apiLib.MyGetApi<List<InfoData>>(InfoConstant.Api.GetList) ?? new();
+            var IsAndroid = FormFactor.IsAndroid();
+            foreach(var model in _models)
+            {
+                if (IsAndroid)
+                {
+                    var url = $"{string.Format(FileUploadDownloadConstant.Api.GetImage, "info", model!.gdImageId + ".png")}";
+                    model.ImageUrl = await _apiLib.MyGetImageArray(url);
+                }
+                else
+                {
+                    model.ImageUrl = $"{_apiLib.Url}{string.Format(FileUploadDownloadConstant.Api.GetImage, "info", model!.gdImageId + ".png")}";
+                }
+            }    
+        }
+        catch
+        {
+            _models = new();
+        }
+    }
+}
+

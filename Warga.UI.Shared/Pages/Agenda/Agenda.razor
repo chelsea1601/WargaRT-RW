@@ -1,0 +1,71 @@
+﻿@page "/agenda"
+@inject ApiLib _apiLib
+@inject NavigationManager _navigation
+
+<PageTitle>Agenda</PageTitle>
+
+<h3>Agenda</h3>
+
+<div>
+    <TelerikGrid Data="_models" PageSize="20" Pageable="true" FilterMode=" GridFilterMode.FilterRow">
+        <GridColumns>
+            <GridColumn Field="@(nameof(AgendaData.szDescription))" Title="Agenda">
+                <Template>
+                    @{
+                        var item = context as AgendaData;
+                    }
+
+                    <div>
+                        <TelerikButton OnClick="() => EditDataHandler(item)" ButtonType="ButtonType.Button" FillMode="@ThemeConstants.Button.FillMode.Link">@item!.szDescription</TelerikButton>
+                    </div>
+                </Template>
+            </GridColumn>
+            <GridColumn Field="@(nameof(AgendaData.dtmAgenda))" Title="Tanggal" DisplayFormat="{0:dd/MMM/yyyy}"></GridColumn>
+        </GridColumns>
+    </TelerikGrid>
+</div>
+
+<div>
+    <TelerikFloatingActionButton Icon="@SvgIcon.PlusCircle" OnClick="AddNewDataHandler">
+
+    </TelerikFloatingActionButton>
+</div>
+
+@code {
+    [CascadingParameter] MainLayout? _main { get; set; }
+    [CascadingParameter] DialogFactory? _dig { get; set; }
+
+    private List<AgendaData> _models { set; get; } = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        await pInitUi();
+    }
+
+    private async Task pInitUi()
+    {
+        try
+        {
+            // get list models/userdata
+            _models = await _apiLib.MyGetApi<List<AgendaData>>(AgendaConstant.Api.GetList) ?? new();
+        }
+        catch (Exception ex)
+        {
+            await _dig!.AlertAsync(ex.Message);
+        }
+    }
+
+    private async Task AddNewDataHandler()
+    {
+        var url = $"/agenda/edit/{Guid.NewGuid()}";
+        _navigation.NavigateTo(url);
+        await Task.CompletedTask;
+    }
+
+    private async Task EditDataHandler(AgendaData? item)
+    {
+        var url = $"/agenda/edit/{item!.gdId}";
+        _navigation.NavigateTo(url);
+        await Task.CompletedTask;
+    }
+}

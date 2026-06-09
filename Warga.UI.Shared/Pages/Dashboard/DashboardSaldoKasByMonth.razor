@@ -1,0 +1,48 @@
+﻿@inject ApiLib _apiLib
+
+<TelerikChart Class="clean-modern-chart">
+    <ChartSeriesItems>
+        <ChartSeries Name="Uang Masuk"
+                     Data="_model.Where(w => w.szDirection == CashinoutConstant.Direction.In)"
+                     CategoryField="@(nameof(DashboardSaldoByMonthData.szMonth))"
+                     Field="@(nameof(DashboardSaldoByMonthData.decAmount))"
+                     Type="ChartSeriesType.Column"
+                     Color="#0d6efd">
+            <ChartSeriesTooltip Visible="true" Background="#1e293b" Color="#fff"></ChartSeriesTooltip>
+        </ChartSeries>
+        <ChartSeries Name="Uang Keluar"
+                     Data="_model.Where(w => w.szDirection == CashinoutConstant.Direction.Out)"
+                     CategoryField="@(nameof(DashboardSaldoByMonthData.szMonth))"
+                     Field="@(nameof(DashboardSaldoByMonthData.decAmount))"
+                     Type="ChartSeriesType.Column"
+                     Color="#f43f5e">
+            <ChartSeriesTooltip Visible="true" Background="#1e293b" Color="#fff"></ChartSeriesTooltip>
+        </ChartSeries>
+    </ChartSeriesItems>
+
+    <ChartValueAxes>
+        <ChartValueAxis>
+            <ChartValueAxisLabels Format="{0:n0}"></ChartValueAxisLabels>
+        </ChartValueAxis>
+    </ChartValueAxes>
+
+    <ChartTitle Text="Saldo Kas per Bulan" Font="bold 16px 'Segoe UI', sans-serif" Color="#1e293b" />
+    <ChartLegend Position="ChartLegendPosition.Bottom" />
+</TelerikChart>
+
+<style>
+    /* Reset style default chart border agar flat minimalis */
+    .clean-modern-chart {
+        border: none !important;
+        background: transparent !important;
+    }
+</style>
+
+@code {
+    private List<DashboardSaldoByMonthData> _model { get; set; } = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        _model = await _apiLib.MyGetApi<List<DashboardSaldoByMonthData>>(DashboardConstant.Api.GetDashboardSaldoByMonthData) ?? new();
+    }
+}

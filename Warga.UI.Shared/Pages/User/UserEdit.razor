@@ -1,0 +1,164 @@
+﻿@page "/user/edit/{gdId:guid?}"
+@inject ApiLib _apiLib
+
+<PageTitle>Form User</PageTitle>
+
+<div class="container-fluid p-4">
+    <button class="btn btn-link text-secondary text-decoration-none p-0 mb-3" @onclick="GoBackHandler">
+        <i class="bi bi-arrow-left"></i> Kembali ke Daftar
+    </button>
+
+    <div class="card border-0 shadow-sm p-4 mx-auto" style="max-width: 500px;">
+        <h5 class="fw-bold mb-4">@(gdId == null ? "Tambah User Baru" : "Edit Data User")</h5>
+
+        <TelerikForm Model="_model">
+            <FormItems>
+                <div class="mb-3">
+                    <label class="form-label text-muted small fw-bold">Username</label>
+                    <TelerikTextBox @bind-Value="_model!.szUserId" Width="100%" />
+                </div>
+                <div class="mb-4">
+                    <label class="form-label text-muted small fw-bold">Password</label>
+                    <TelerikTextBox @bind-Value="_model!.szPassword" Password="true" Width="100%" />
+                </div>
+
+                <FormItem>
+                    <Template>
+                        <label>Tipe User</label>
+                        <TelerikRadioGroup Data="@_UserTypes" @bind-Value="_model!.szUserType"></TelerikRadioGroup>
+                    </Template>
+                </FormItem>
+
+                <FormItem>
+                    <Template>
+                        <TelerikUpload OnSuccess="OnSuccesHandler"
+                                       Multiple="false"
+                                       AutoUpload="true"
+                                       SaveUrl="@_szSaveUrl"
+                                       AllowedExtensions="@_AllowedExtension"
+                                       MaxFileSize="@FileUploadDownloadConstant.MaxFileSize"
+                                       OnUpload="OnUploadHanlder">
+
+                        </TelerikUpload>
+                        <div style="width:500px; height:300px;">
+                            <img src="@_szImageUrl" style="width:100%;height:100%;" />
+                        </div>
+                    </Template>
+                </FormItem>
+            </FormItems>
+
+            
+
+            <FormButtons>
+                <div class="w-100 d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                    <div>
+                        @if (gdId != null)
+                        {
+                            <TelerikButton ButtonType="ButtonType.Button" OnClick="DeleteHandler"
+                                           ThemeColor="@ThemeConstants.Button.ThemeColor.Error"
+                                           FillMode="@ThemeConstants.Button.FillMode.Flat">
+                                Hapus
+                            </TelerikButton>
+                        }
+                    </div>
+
+                    <div class="d-flex gap-2">
+                        <TelerikButton ButtonType="ButtonType.Button" OnClick="GoBackHandler"
+                                       FillMode="@ThemeConstants.Button.FillMode.Outline">
+                            Batal
+                        </TelerikButton>
+                        <TelerikButton ButtonType="ButtonType.Button" OnClick="SaveHandler"
+                                       ThemeColor="@ThemeConstants.Button.ThemeColor.Primary">
+                            Simpan
+                        </TelerikButton>
+                    </div>
+                </div>
+            </FormButtons>
+        </TelerikForm>
+    </div>
+</div>
+
+@code {
+    [CascadingParameter] MainLayout? _main { get; set; }
+    [CascadingParameter] DialogFactory? _dig { get; set; }
+    [Parameter] public Guid? gdId { get; set; }
+    private UserData? _model { set; get; } = new();
+
+    private List<string> _UserTypes { get; set; } = UserConstant.UserType.list;
+
+    private string _szSaveUrl { get; set; } = default!;
+    private List<string> _AllowedExtension { set; get; } = new List<string>()
+    {
+        ".png", ".jpg", ".webp", ".jpeg"
+    };
+    private string _szImageUrl { set; get; } = default!;
+
+    protected override async Task OnInitializedAsync() => await pInitUi();
+
+    private async Task pInitUi()
+    {
+        _szSaveUrl = $"{_apiLib.Url}{FileUploadDownloadConstant.Api.saveUrl}";
+
+        _szImageUrl = $"{_apiLib.Url}{string.Format(FileUploadDownloadConstant.Api.GetImage, "User", gdId + ".png")}";
+        _model = new UserData { gdId = gdId.GetValueOrDefault() };
+        var bIsExist = await _apiLib.MyGetApi<bool>(string.Format(UserConstant.Api.IsExist, gdId));
+        if (bIsExist)
+        {
+            _model = await _apiLib.MyGetApi<UserData?>(string.Format(UserConstant.Api.Get, gdId));
+        }
+    }
+
+    private async Task SaveHandler()
+    {
+        try
+        {
+            var bIsExist = await _apiLib.MyGetApi<bool>(string.Format(UserConstant.Api.IsExist, _model!.gdId));
+            if (bIsExist)
+            {
+                await _apiLib.MyUpdateApi<UserData>(UserConstant.Api.Update, _model);
+                await _dig!.AlertAsync("Data Berhasil di Update");
+            }
+            else
+            {
+                await _apiLib.MyPostApi<UserData>(UserConstant.Api.create, _model);
+                await _dig!.AlertAsync("Data Berhasil di Buat");
+            }
+            await _main!.GoBack();
+        }
+        catch (Exception ex)
+        {
+            await _dig!.AlertAsync(ex.Message);
+        }
+    }
+
+    private async Task DeleteHandler()
+    {
+        try
+        {
+            await _apiLib.MyDeleteApi(string.Format(UserConstant.Api.Delete, _model!.gdId));
+            await _main!.GoBack();
+            await _dig!.AlertAsync("Data Berhasil di hapus");
+        }
+        catch (Exception ex)
+        {
+            await _dig!.AlertAsync(ex.Message);
+        }
+    }
+
+    private async Task OnUploadHanlder(UploadEventArgs args)
+    {
+       
+        args.RequestData.Add("szUploadType", "user");
+        args.RequestData.Add("szFileName", $"{gdId}.png");
+
+        await Task.CompletedTask;
+    }
+
+    private async Task OnSuccesHandler(UploadSuccessEventArgs args)
+    {
+        _szImageUrl = $"{_apiLib.Url}{string.Format(FileUploadDownloadConstant.Api.GetImage, "User", gdId + ".png")}";
+        await Task.CompletedTask;
+    }
+
+    private async Task GoBackHandler() => await _main!.GoBack();
+}

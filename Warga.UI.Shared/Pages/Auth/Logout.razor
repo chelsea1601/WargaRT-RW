@@ -1,0 +1,14 @@
+﻿@inject ApiLib _apiLib
+@inject NavigationManager _navigationManager
+@page "/Logout"
+
+@code {
+    [CascadingParameter] MainLayout? _main { get; set; }
+    [CascadingParameter] DialogFactory? _dig { get; set; }
+    protected async override Task OnInitializedAsync()
+    {
+        await _apiLib.Logout();
+        _navigationManager.NavigateTo("/");
+        await _dig!.AlertAsync("Berhasil Logout");
+    }
+}
